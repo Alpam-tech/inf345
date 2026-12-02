@@ -36,60 +36,60 @@ weeks:
   - week: 6
     module: containers
     topic: Container security & module wrap-up
-    activity: Lab work
-    lecture: null
+    activity: Lecture & hands-on lab
+    lecture: lectures/06-container-security/slides.md
     lab_due: labs/01-containers-podman
   - week: 7
     module: automation
     topic: Configuration management & Ansible basics
     activity: Lecture & hands-on lab
-    lecture: null
+    lecture: lectures/07-ansible-basics/slides.md
     lab_due: null
   - week: 8
     module: automation
     topic: Playbooks, roles, variables
     activity: Lecture & hands-on lab
-    lecture: null
+    lecture: lectures/08-playbooks-roles-variables/slides.md
     lab_due: null
   - week: 9
     module: automation
     topic: Idempotence & testing with Molecule
     activity: Lecture & hands-on lab
-    lecture: null
+    lecture: lectures/09-idempotence-molecule/slides.md
     lab_due: null
   - week: 10
     module: automation
     topic: Ansible in production patterns
     activity: Lab work
-    lecture: null
+    lecture: lectures/10-ansible-production/slides.md
     lab_due: labs/02-automation-ansible
   - week: 11
     module: cicd
     topic: CI/CD concepts & GitHub Actions basics
     activity: Lecture & hands-on lab
-    lecture: null
+    lecture: lectures/11-cicd-github-actions/slides.md
     lab_due: null
   - week: 12
     module: cicd
     topic: Building & testing pipelines
     activity: Lecture & hands-on lab
-    lecture: null
+    lecture: lectures/12-building-testing-pipelines/slides.md
     lab_due: null
   - week: 13
     module: cicd
     topic: Security scanning & module wrap-up
     activity: Lab work
-    lecture: null
+    lecture: lectures/13-security-scanning/slides.md
     lab_due: labs/03-cicd-pipeline
   - week: 14
     module: capstone
     topic: Capstone integration work session
-    activity: Project work
-    lecture: null
+    activity: Lecture & project work
+    lecture: lectures/14-capstone-kickoff/slides.md
     lab_due: null
   - week: 15
     module: capstone
-    topic: Capstone demos & course wrap-up
-    activity: Project presentations
+    topic: Course wrap-up
+    activity: "Capstone due Mon 7 Dec, 23:59: code, report and video"
     lecture: null
     lab_due: labs/04-capstone
